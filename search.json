@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "reflections.html",
+    "href": "reflections.html",
+    "title": "Reflections",
+    "section": "",
+    "text": "In a Clinical Trials class, our task was to design a trial and present it in slides. I initially found PICOT confusing. I found my starting point when I asked what we wanted to know about the patients. Once that was clear, I could choose the treatments to compare, the outcome and the follow-up period. Only then could I think sensibly about the difference we hoped to detect and the sample size it would require.\n\n\n\nThe feedback was encouraging, but my teacher raised a question I had given too little attention to: could we afford to recruit enough people for a comparison of two active drugs? A design can answer an interesting question on paper and still yield an imprecise estimate with the resources available. That feedback changed the order in which I would discuss feasibility.\n\n\n\nNext time I would look up earlier studies for plausible effect sizes and variability, then compare the resulting sample-size requirements with the recruitment budget. If we considered using historical patient data, I would first ask whether the groups, outcome measurements and periods of care were comparable. I chose the three-question reflection model because it turns one specific comment from my teacher into a decision I can change in my next design."
+  },
+  {
+    "objectID": "reflections.html#moving-into-the-msc",
+    "href": "reflections.html#moving-into-the-msc",
+    "title": "Reflections",
+    "section": "",
+    "text": "In a Clinical Trials class, our task was to design a trial and present it in slides. I initially found PICOT confusing. I found my starting point when I asked what we wanted to know about the patients. Once that was clear, I could choose the treatments to compare, the outcome and the follow-up period. Only then could I think sensibly about the difference we hoped to detect and the sample size it would require.\n\n\n\nThe feedback was encouraging, but my teacher raised a question I had given too little attention to: could we afford to recruit enough people for a comparison of two active drugs? A design can answer an interesting question on paper and still yield an imprecise estimate with the resources available. That feedback changed the order in which I would discuss feasibility.\n\n\n\nNext time I would look up earlier studies for plausible effect sizes and variability, then compare the resulting sample-size requirements with the recruitment budget. If we considered using historical patient data, I would first ask whether the groups, outcome measurements and periods of care were comparable. I chose the three-question reflection model because it turns one specific comment from my teacher into a decision I can change in my next design."
+  },
+  {
+    "objectID": "reflections.html#four-areas-of-development",
+    "href": "reflections.html#four-areas-of-development",
+    "title": "Reflections",
+    "section": "Four areas of development",
+    "text": "Four areas of development\n\nPersonal effectiveness\nMy weekly plan gives coursework about half my time until 24 January. I group routine tasks and keep a separate block for methods reading. At each weekly review I can check whether I actually reproduced an analysis during that block and adjust the next week accordingly.\n\n\nEmployability\nI think employers value an analyst who can explain what a metric allows someone to decide. Suppose total visits rise. That alone cannot tell a manager whether more doctors were reached: the same doctors may have received extra visits. I would first count distinct target doctors visited, then check repeat visits against the visit plan. I can practise giving that explanation in English using a mock interview and check whether my answer names the measure, its limitation and a next step.\n\n\nAcademic development\nI learn a method best by writing it out again without copying. In an R practical I will name the input, transformation and output at each step, then rerun it on a different subset. A changed result that I can predict and explain is a better check of my understanding than recognising familiar code.\n\n\nResearch development\nI received my first-choice MSc project, ASMHI41, on RSV vaccination in older adults using CPRD Aurum. I want to move from my earlier experience with propensity score matching to strategies that change over time. My first check will be whether I can define the observed vaccination strategy and the strategy of remaining unvaccinated throughout follow-up, then explain to my supervisors how changing health status could affect both uptake and outcomes."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yiling Yuan",
+    "section": "",
+    "text": "I keep photographs as well as figures. A street scene records what was in front of me at a particular moment. The chart from my undergraduate dissertation records something different: what my model predicted before I compared it with the observed prices. Together they show two things I make time for, photography and working out what data can tell me."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Yiling Yuan",
+    "section": "",
+    "text": "I keep photographs as well as figures. A street scene records what was in front of me at a particular moment. The chart from my undergraduate dissertation records something different: what my model predicted before I compared it with the observed prices. Together they show two things I make time for, photography and working out what data can tell me."
+  },
+  {
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "experience",
+    "section": "",
+    "text": "##Coming soon"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\nDownload CV (Word)\nKing’s College London | MSc Health Data Science, 2026–present. Causal inference, clinical trials, prediction and longitudinal modelling.\nShanghai Lixin University of Accounting and Finance | Applied Statistics, 2022–2026. Top 10% in my programme in 2024–25."
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "CV",
+    "section": "Experience",
+    "text": "Experience\nAstellas, Central Marketing | Jan–Jun 2026. Built an Excel sales report spanning three regions and 30 provincial markets.\nAlfasigma, Sales Force Effectiveness | Jun–Dec 2025. Analysed field activity across four regions and tested sales allocation and data migration in a new CRM.\nShanghai Yunshan, Industry Research | Jan–Apr 2025. Researched company operations using Choice data and visualised financial trends in Power BI."
+  },
+  {
+    "objectID": "cv.html#projects-and-skills",
+    "href": "cv.html#projects-and-skills",
+    "title": "CV",
+    "section": "Projects and skills",
+    "text": "Projects and skills\nUndergraduate dissertation: compared ARIMA and a wavelet–ARIMA–LSTM model for stock-price forecasting.\nTeam project: compared Holt–Winters and seasonal ARIMA using monthly retail sales. Tools: R, Python, SQL, Excel and Power BI. Working knowledge of Stata and basic SAS."
+  },
+  {
+    "objectID": "goals.html",
+    "href": "goals.html",
+    "title": "Goals & Plan",
+    "section": "",
+    "text": "I came to pharmaceutical analytics through an opportunity to join Alfasigma’s sales force effectiveness team. I liked the energy of the people I worked with and found myself wanting to understand the questions behind their reports. My second placement, in the XTANDI marketing team at Astellas, gave me another reason to stay: the same national sales figure could prompt very different questions once I looked at individual regions or hospitals. These experiences helped me choose the Health Data Science MSc at King’s.\n\n\n\nI want to work in pharmaceutical commercial analytics or life sciences consulting. On the research side, I want to assess real-world effectiveness and explain the uncertainty to teams preparing market access evidence or communicating product findings. On the commercial side, I want to help teams decide where to investigate gaps in field activity. I would judge the quality of my work by whether the evidence supports the decision. Sales, coverage and access outcomes can then be tracked at team level."
+  },
+  {
+    "objectID": "goals.html#education-and-career-goals",
+    "href": "goals.html#education-and-career-goals",
+    "title": "Goals & Plan",
+    "section": "",
+    "text": "I came to pharmaceutical analytics through an opportunity to join Alfasigma’s sales force effectiveness team. I liked the energy of the people I worked with and found myself wanting to understand the questions behind their reports. My second placement, in the XTANDI marketing team at Astellas, gave me another reason to stay: the same national sales figure could prompt very different questions once I looked at individual regions or hospitals. These experiences helped me choose the Health Data Science MSc at King’s.\n\n\n\nI want to work in pharmaceutical commercial analytics or life sciences consulting. On the research side, I want to assess real-world effectiveness and explain the uncertainty to teams preparing market access evidence or communicating product findings. On the commercial side, I want to help teams decide where to investigate gaps in field activity. I would judge the quality of my work by whether the evidence supports the decision. Sales, coverage and access outcomes can then be tracked at team level."
+  },
+  {
+    "objectID": "goals.html#swot-and-reflection",
+    "href": "goals.html#swot-and-reflection",
+    "title": "Goals & Plan",
+    "section": "SWOT and reflection",
+    "text": "SWOT and reflection\n\nStrength\nAt Alfasigma I matched target doctors with recorded visits and compared coverage across four regions. The overall figure concealed a region where nearly one in three target doctors had no recorded visit. This gave the team a specific group to investigate.\n\n\nWeakness\nI can often follow the broad structure of an analysis but lose track of what an intermediate object contains in a long script. I need more practice reconstructing the steps myself.\n\n\nOpportunity\nCourse practicals give me small examples I can rebuild. The MSc research project gives me a longer problem to return to with my supervisors, while the university’s life sciences consulting society offers a place to explore how others use analysis in industry.\n\n\nThreat and reflection\nCoursework, recruitment and PhD applications compete for time. Filling in the four categories was straightforward. The harder question was how to protect the uninterrupted time that difficult methods need when smaller tasks have obvious deadlines. The exercise confirmed why I already use a weekly plan."
+  },
+  {
+    "objectID": "goals.html#smart-action-plan",
+    "href": "goals.html#smart-action-plan",
+    "title": "Goals & Plan",
+    "section": "SMART action plan",
+    "text": "SMART action plan\n\nShort term\nBy 6 December I plan to read Chapter 12 of What If and reproduce the NHEFS weighting example in R. I will save the script and explain the change from the unweighted to the weighted estimate. I plan to take one methodological question to my first project meeting on 8 December and complete CPRD online training by 20 December.\n\n\nMedium term\nBy 29 January I plan to complete my Project Agreement and goals form. By 5 March I aim to submit a 1,500-word research plan specifying the cohort, treatment strategies, follow-up and approach to confounding. My supervisors’ feedback will help me identify assumptions that still need work. Alongside this I have scheduled two 30-minute SQL sessions each week in December and January.\n\n\nLong term\nBy the end of the MSc, my aim is to produce a reproducible analysis for the agreed RSV project and a one-page summary for a reader outside statistics. I will check that the code regenerates the main result in the authorised research environment and that the summary explains both the comparison and a plausible source of bias."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "projects",
+    "section": "",
+    "text": "##Coming soon"
+  }
+]
