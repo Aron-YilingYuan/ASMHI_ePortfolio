@@ -1,0 +1,36 @@
+---
+title: "Reflections"
+format: html
+---
+
+## Moving into the MSc
+
+### What?
+
+In a Clinical Trials class, our task was to design a trial and present it in slides. I initially found PICOT confusing. I found my starting point when I asked what we wanted to know about the patients. Once that was clear, I could choose the treatments to compare, the outcome and the follow-up period. Only then could I think sensibly about the difference we hoped to detect and the sample size it would require.
+
+### So what?
+
+The feedback was encouraging, but my teacher raised a question I had given too little attention to: could we afford to recruit enough people for a comparison of two active drugs? A design can answer an interesting question on paper and still yield an imprecise estimate with the resources available. That feedback changed the order in which I would discuss feasibility.
+
+### Now what?
+
+Next time I would look up earlier studies for plausible effect sizes and variability, then compare the resulting sample-size requirements with the recruitment budget. If we considered using historical patient data, I would first ask whether the groups, outcome measurements and periods of care were comparable. I chose the three-question reflection model because it turns one specific comment from my teacher into a decision I can change in my next design.
+
+## Four areas of development
+
+### Personal effectiveness
+
+My weekly plan gives coursework about half my time until 24 January. I group routine tasks and keep a separate block for methods reading. At each weekly review I can check whether I actually reproduced an analysis during that block and adjust the next week accordingly.
+
+### Employability
+
+I think employers value an analyst who can explain what a metric allows someone to decide. Suppose total visits rise. That alone cannot tell a manager whether more doctors were reached: the same doctors may have received extra visits. I would first count distinct target doctors visited, then check repeat visits against the visit plan. I can practise giving that explanation in English using a mock interview and check whether my answer names the measure, its limitation and a next step.
+
+### Academic development
+
+I learn a method best by writing it out again without copying. In an R practical I will name the input, transformation and output at each step, then rerun it on a different subset. A changed result that I can predict and explain is a better check of my understanding than recognising familiar code.
+
+### Research development
+
+I received my first-choice MSc project, ASMHI41, on RSV vaccination in older adults using CPRD Aurum. I want to move from my earlier experience with propensity score matching to strategies that change over time. My first check will be whether I can define the observed vaccination strategy and the strategy of remaining unvaccinated throughout follow-up, then explain to my supervisors how changing health status could affect both uptake and outcomes.

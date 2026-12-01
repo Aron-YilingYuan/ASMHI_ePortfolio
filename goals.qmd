@@ -1,0 +1,45 @@
+---
+title: "Goals & Plan"
+---
+
+## Education and career goals
+
+### Why I stayed in healthcare
+
+I came to pharmaceutical analytics through an opportunity to join Alfasigma’s sales force effectiveness team. I liked the energy of the people I worked with and found myself wanting to understand the questions behind their reports. My second placement, in the XTANDI marketing team at Astellas, gave me another reason to stay: the same national sales figure could prompt very different questions once I looked at individual regions or hospitals. These experiences helped me choose the Health Data Science MSc at King’s.
+
+### Two decisions I want to support
+
+I want to work in pharmaceutical commercial analytics or life sciences consulting. On the research side, I want to assess real-world effectiveness and explain the uncertainty to teams preparing market access evidence or communicating product findings. On the commercial side, I want to help teams decide where to investigate gaps in field activity. I would judge the quality of my work by whether the evidence supports the decision. Sales, coverage and access outcomes can then be tracked at team level.
+
+## SWOT and reflection
+
+### Strength
+
+At Alfasigma I matched target doctors with recorded visits and compared coverage across four regions. The overall figure concealed a region where nearly one in three target doctors had no recorded visit. This gave the team a specific group to investigate.
+
+### Weakness
+
+I can often follow the broad structure of an analysis but lose track of what an intermediate object contains in a long script. I need more practice reconstructing the steps myself.
+
+### Opportunity
+
+Course practicals give me small examples I can rebuild. The MSc research project gives me a longer problem to return to with my supervisors, while the university’s life sciences consulting society offers a place to explore how others use analysis in industry.
+
+### Threat and reflection
+
+Coursework, recruitment and PhD applications compete for time. Filling in the four categories was straightforward. The harder question was how to protect the uninterrupted time that difficult methods need when smaller tasks have obvious deadlines. The exercise confirmed why I already use a weekly plan.
+
+## SMART action plan
+
+### Short term
+
+By 6 December I plan to read Chapter 12 of What If and reproduce the NHEFS weighting example in R. I will save the script and explain the change from the unweighted to the weighted estimate. I plan to take one methodological question to my first project meeting on 8 December and complete CPRD online training by 20 December.
+
+### Medium term
+
+By 29 January I plan to complete my Project Agreement and goals form. By 5 March I aim to submit a 1,500-word research plan specifying the cohort, treatment strategies, follow-up and approach to confounding. My supervisors’ feedback will help me identify assumptions that still need work. Alongside this I have scheduled two 30-minute SQL sessions each week in December and January.
+
+### Long term
+
+By the end of the MSc, my aim is to produce a reproducible analysis for the agreed RSV project and a one-page summary for a reader outside statistics. I will check that the code regenerates the main result in the authorised research environment and that the summary explains both the comparison and a plausible source of bias.

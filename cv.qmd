@@ -1,0 +1,27 @@
+---
+title: "CV"
+format: html
+---
+
+## Master CV
+
+## Education
+[Download CV (Word)](Yiling_Yuan_CV_Business_Analytics.docx)
+
+King’s College London \| MSc Health Data Science, 2026–present. Causal inference, clinical trials, prediction and longitudinal modelling.
+
+Shanghai Lixin University of Accounting and Finance \| Applied Statistics, 2022–2026. Top 10% in my programme in 2024–25.
+
+## Experience
+
+Astellas, Central Marketing \| Jan–Jun 2026. Built an Excel sales report spanning three regions and 30 provincial markets.
+
+Alfasigma, Sales Force Effectiveness \| Jun–Dec 2025. Analysed field activity across four regions and tested sales allocation and data migration in a new CRM.
+
+Shanghai Yunshan, Industry Research \| Jan–Apr 2025. Researched company operations using Choice data and visualised financial trends in Power BI.
+
+## Projects and skills
+
+Undergraduate dissertation: compared ARIMA and a wavelet–ARIMA–LSTM model for stock-price forecasting.
+
+Team project: compared Holt–Winters and seasonal ARIMA using monthly retail sales. Tools: R, Python, SQL, Excel and Power BI. Working knowledge of Stata and basic SAS.

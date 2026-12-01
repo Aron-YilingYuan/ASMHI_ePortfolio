@@ -1,0 +1,16 @@
+---
+title: "Yiling Yuan"
+subtitle: "King’s College London"
+---
+
+## About me
+
+::: {layout="[30,70]"}
+![](images/street.jpg){fig-alt="Street scene photograph"}
+
+![](images/forecast.png){fig-alt="Forecast chart from my undergraduate dissertation"}
+:::
+
+### Photography and prediction
+
+I keep photographs as well as figures. A street scene records what was in front of me at a particular moment. The chart from my undergraduate dissertation records something different: what my model predicted before I compared it with the observed prices. Together they show two things I make time for, photography and working out what data can tell me.

@@ -1,0 +1,30 @@
+project:
+  type: website
+  resources:
+  - Yiling_Yuan_CV_Business_Analytics.docx
+
+website:
+  title: "Yiling Yuan · ePortfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: reflections.qmd
+        text: Reflections
+      - href: goals.qmd
+        text: Goals & Plan
+      - href: cv.qmd
+        text: CV
+      # Projects 和 Experience 暂时没有内容，先不放进导航栏。
+      # 以后要加回来，删掉下面四行开头的 # 就行。
+      # - href: projects.qmd
+      #   text: Projects
+      # - href: experience.qmd
+      #   text: Experience
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    lang: en-GB
